@@ -1,0 +1,18 @@
+{
+  "preCommit": {
+    "description": "コミット前に規約チェックを実行（オプション）",
+    "enabled": false,
+    "command": "/standards-check-only --summary",
+    "continueOnError": true,
+    "options": {
+      "interactive": true,
+      "timeout": 60000
+    }
+  },
+  "postCommit": {
+    "description": "コミット後の通知（オプション）",
+    "enabled": false,
+    "command": "echo 'コミット完了。/enforce-standardsでPRを作成できます。'",
+    "continueOnError": true
+  }
+}

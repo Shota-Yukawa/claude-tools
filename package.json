@@ -1,0 +1,36 @@
+{
+  "name": "code-standards-enforcer",
+  "version": "1.0.0",
+  "description": "社内コード規約の自動適用ツール - コード規約違反の検出・修正、タイポ修正、PR作成までを自動化",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "install-mcp": "npm install -g @modelcontextprotocol/server-github @modelcontextprotocol/server-filesystem"
+  },
+  "keywords": [
+    "code-standards",
+    "code-quality",
+    "automation",
+    "pull-request",
+    "coding-conventions",
+    "claude-code",
+    "mcp",
+    "github"
+  ],
+  "author": "Your Company",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/company/code-standards-enforcer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/company/code-standards-enforcer/issues"
+  },
+  "homepage": "https://github.com/company/code-standards-enforcer#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "peerDependencies": {
+    "@anthropic-ai/claude-code": ">=1.0.0"
+  }
+}

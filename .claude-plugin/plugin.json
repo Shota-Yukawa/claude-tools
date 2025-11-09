@@ -1,0 +1,24 @@
+{
+  "name": "code-standards-enforcer",
+  "version": "1.0.0",
+  "description": "コード規約とタイポを自動修正し、PRを作成する Claude Code プラグイン。GitHub CLI (gh) が必要です。",
+  "author": {
+    "name": "Your Company",
+    "email": "dev@company.com",
+    "url": "https://company.com"
+  },
+  "homepage": "https://github.com/company/code-standards-enforcer",
+  "repository": "https://github.com/company/code-standards-enforcer",
+  "license": "MIT",
+  "keywords": [
+    "code-standards",
+    "coding-conventions",
+    "code-quality",
+    "typo-fixer",
+    "pull-request",
+    "automation",
+    "github-cli"
+  ],
+  "commands": "commands",
+  "agents": "agents"
+}

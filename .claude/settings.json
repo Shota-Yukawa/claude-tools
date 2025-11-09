@@ -1,0 +1,63 @@
+{
+  "$schema": "./settings.schema.json",
+  "description": "Code Standards Enforcer - 統合設定ファイル",
+
+  "codeStandards": {
+    "defaultTargetBranch": "plan",
+
+    "standardsFile": {
+      "comment": "コード規約Wordファイルの場所（優先順位順）",
+      "github": {
+        "repo": "company/coding-standards",
+        "path": "standards/coding-standards.docx",
+        "branch": "main"
+      },
+      "local": {
+        "path": "~/.company-standards/coding-standards.docx"
+      }
+    },
+
+    "allowUncommittedChanges": true,
+    "autoFixSafeViolations": true,
+    "skipUserConfirmationForTypos": true,
+    "autoPush": false,
+    "autoCreatePR": true,
+    "prTemplate": "default",
+
+    "checkOnly": {
+      "defaultFormat": "detailed",
+      "showAutoFixableOnly": false,
+      "exitOnViolation": true
+    },
+
+    "excludePatterns": [
+      "**/node_modules/**",
+      "**/vendor/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/target/**",
+      "**/*.min.*",
+      "**/*.generated.*",
+      "**/*_pb.*",
+      "**/*.bundle.*"
+    ]
+  },
+
+  "github": {
+    "defaultReviewer": [],
+    "defaultLabels": ["code-standards"],
+    "prBodyTemplate": "default"
+  },
+
+  "hooks": {
+    "comment": "フック設定（hooks/hooks.jsonから移行）",
+    "preCommit": {
+      "enabled": false,
+      "command": "/standards-check-only --summary"
+    },
+    "postCommit": {
+      "enabled": false,
+      "command": "echo 'コミット完了。/enforce-standardsでPRを作成できます。'"
+    }
+  }
+}
